@@ -1,0 +1,26 @@
+# Move build artifacts (regenerable)
+build/
+
+# Node
+deploy-scripts/node_modules/
+node_modules/
+
+# Env / secrets (never commit)
+.env
+.env.deploy
+.env.*.local
+*.key
+wallets.json
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Compile output
+*.mv
+*.json.bak
+
+# Test cache
+.aptos/

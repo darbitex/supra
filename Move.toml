@@ -1,0 +1,13 @@
+[package]
+name = "DarbitexSupra"
+version = "0.2.1"
+upgrade_policy = "compatible"
+authors = ["Rera", "Claude (Anthropic)"]
+license = "Unlicense"
+
+[addresses]
+darbitex = "_"
+treasury = "0xf94995caaa3c02f1975664cf68f7e975aa68637181dc3fc56d7887453628c900"
+
+[dependencies]
+SupraFramework = { git = "https://github.com/Entropy-Foundation/aptos-core.git", subdir = "aptos-move/framework/supra-framework", rev = "306b60776be2ba382e35e327a7812233ae7acb13" }
